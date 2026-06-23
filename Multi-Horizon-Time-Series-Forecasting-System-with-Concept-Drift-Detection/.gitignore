@@ -23,3 +23,12 @@ __pycache__/
 # =========================
 .DS_Store
 Thumbs.db
+
+# =========================
+# MLflow & Databases
+# =========================
+mlflow.db
+mlflow.db-journal
+mlruns/
+*.db
+*.sqlite
